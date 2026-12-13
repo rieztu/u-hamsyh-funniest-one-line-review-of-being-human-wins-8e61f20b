@@ -6,7 +6,7 @@ import os
 
 LINE = (
     "Great graphics, terrible battery: needs eight hours of charging "
-    "nightly, still cries at emails, and the warranty apparently "
+    "nightly, crashes at mild criticism, and the warranty apparently "
     "excludes knees — ★★☆☆☆"
 )
 
